@@ -1,0 +1,17 @@
+{
+  "name": "limitless-site",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix frontend run dev\" \"cargo run --manifest-path backend/Cargo.toml\"",
+    "dev:web": "npm --prefix frontend run dev",
+    "dev:server": "cargo run --manifest-path backend/Cargo.toml",
+    "dev:bot": "python bot/bot.py",
+    "build": "npm --prefix frontend run build",
+    "build:web": "npm --prefix frontend run build",
+    "build:server": "cargo build --manifest-path backend/Cargo.toml --release",
+    "build:bot": "python -m compileall bot"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
